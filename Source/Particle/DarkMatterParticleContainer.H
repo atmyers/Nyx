@@ -18,8 +18,8 @@ public:
       real_comp_names.push_back("zvel");
     }
 
-    using MyParIter = amrex::ParIter<1+AMREX_SPACEDIM>;
-    using MyConstParIter = amrex::ParConstIter<1+AMREX_SPACEDIM>;
+    using MyParIter = amrex::ParIter<1 + AMREX_SPACEDIM>;
+    using MyConstParIter = amrex::ParConstIter<1 + AMREX_SPACEDIM>;
 
     virtual ~DarkMatterParticleContainer () {}
 
